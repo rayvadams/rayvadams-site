@@ -154,3 +154,14 @@ footer { border-top: 1px solid var(--rule); }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; }
 }
+
+/* ---------- research notes (dated posts) ---------- */
+.post-index ul { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 6px; }
+.post-index li { font: 500 15px/1.4 var(--sans); }
+.post-index time, .post-head time { font: 500 13px/1.4 var(--sans); color: var(--muted); letter-spacing: .02em; text-transform: uppercase; margin-right: 10px; }
+.post { padding: 44px 0 8px; border-top: 1px solid var(--rule); margin-top: 36px; }
+.post-head { margin-bottom: 18px; }
+.post-head time { display: block; margin-bottom: 6px; }
+.post h2.post-title { font: 600 30px/1.2 var(--serif); text-transform: none; letter-spacing: -.01em; color: var(--ink); display: block; margin: 0; }
+.post h2.post-title::after { content: none; }
+.post .update { font-size: .95em; color: var(--ink-2); border-left: 3px solid var(--accent); padding-left: 12px; }
